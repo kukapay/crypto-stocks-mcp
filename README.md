@@ -6,6 +6,10 @@ An MCP server that tracks real-time data for major crypto-related stocks to help
 ![Python Version](https://img.shields.io/badge/python-3.10%2B-blue)
 ![Status](https://img.shields.io/badge/status-active-brightgreen.svg)
 
+<a href="https://glama.ai/mcp/servers/@kukapay/crypto-stocks-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@kukapay/crypto-stocks-mcp/badge" alt="crypto-stocks-mcp MCP server" />
+</a>
+
 ## Features
 
 - **List Crypto Stocks**: Retrieve a list of crypto-related stocks (e.g., Coinbase, MicroStrategy) in a table format.
@@ -123,4 +127,3 @@ Using an MCP-compatible client (e.g., Claude Desktop or MCP Inspector):
 ## License
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
-
