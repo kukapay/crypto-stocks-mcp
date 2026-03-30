@@ -13,6 +13,10 @@ An MCP server that tracks real-time data for major crypto-related stocks to help
 - **Historical Data**: Access historical stock prices and trading volumes for a specified number of days.
 - **Query Prompts**: Generate natural language prompts for querying stock information.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/kukapay-crypto-stocks-mcp).
+
 ## Installation
 
 ### Prerequisites
